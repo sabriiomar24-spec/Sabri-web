@@ -739,32 +739,28 @@ footer p {
   .features-grid {
     grid-template-columns: repeat(2,minmax(0,1fr));
   }
-
-  .apps-grid {
-    gap: 17px;
-  }
 }
 
 @media(max-width:650px) {
   .container {
-    width: calc(100% - 30px);
+    width: calc(100% - 24px);
   }
 
   .nav-inner {
-    height: 66px;
+    height: 64px;
   }
 
   .brand {
-    font-size: 20px;
+    font-size: 19px;
   }
 
   .brand-icon {
-    width: 39px;
-    height: 39px;
+    width: 38px;
+    height: 38px;
   }
 
   .nav-links {
-    gap: 12px;
+    gap: 8px;
   }
 
   .nav-links a {
@@ -773,91 +769,164 @@ footer p {
 
   .nav-links .nav-download {
     display: block;
-    padding: 8px 13px;
-    font-size: 13px;
+    padding: 8px 12px;
+    font-size: 12px;
   }
 
   .hero {
-    padding: 125px 15px 60px;
+    padding: 115px 12px 45px;
   }
 
   .hero h1 {
-    font-size: 39px;
+    font-size: 36px;
   }
 
   .hero-description {
     font-size: 15px;
   }
 
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 12px 17px;
+    font-size: 14px;
+  }
+
   .hero-visual {
-    margin-top: 45px;
-    gap: 13px;
+    margin-top: 35px;
+    gap: 12px;
   }
 
   .visual-card {
-    width: 100px;
-    height: 100px;
-    border-radius: 23px;
+    width: 85px;
+    height: 85px;
+    border-radius: 20px;
   }
 
   .visual-card svg {
-    width: 46px;
-    height: 46px;
+    width: 40px;
+    height: 40px;
   }
 
   .section {
-    padding: 55px 0;
+    padding: 42px 0;
   }
 
   .section-heading {
-    margin-bottom: 30px;
+    margin-bottom: 25px;
   }
 
+  /* Horizontal app cards */
+
   .apps-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    overflow-x: auto;
+    gap: 14px;
+    padding: 5px 2px 18px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    overscroll-behavior-x: contain;
+  }
+
+  .app-card {
+    flex: 0 0 310px;
+    min-width: 310px;
+    scroll-snap-align: start;
   }
 
   .app-cover {
-    height: 180px;
+    height: 145px;
+  }
+
+  .cover-icon {
+    width: 85px;
+    height: 85px;
+  }
+
+  .cover-icon svg {
+    width: 45px;
+    height: 45px;
   }
 
   .app-content {
-    padding: 22px;
+    padding: 18px;
+  }
+
+  .app-title h3 {
+    font-size: 21px;
+  }
+
+  .app-description {
+    font-size: 14px;
+  }
+
+  .features-list {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 10px 6px;
+  }
+
+  .feature-item {
+    font-size: 12px;
+  }
+
+  .download-btn {
+    padding: 14px 10px;
+    font-size: 15px;
   }
 
   .features-grid {
     grid-template-columns: repeat(2,minmax(0,1fr));
-    gap: 11px;
+    gap: 10px;
   }
 
   .feature-card {
-    padding: 19px 14px;
+    padding: 16px 12px;
+  }
+
+  .feature-card h3 {
+    font-size: 15px;
+  }
+
+  .feature-card p {
+    font-size: 12px;
   }
 
   .install-box {
-    padding: 20px 15px;
+    padding: 18px 13px;
+  }
+
+  .install-step {
+    gap: 11px;
+  }
+
+  .install-step p {
+    font-size: 13px;
   }
 
   .cta {
-    padding: 38px 17px;
+    padding: 32px 14px;
   }
 
   footer {
-    margin-top: 50px;
+    margin-top: 45px;
   }
 }
 
 @media(max-width:360px) {
-  .hero h1 {
-    font-size: 33px;
+  .app-card {
+    flex-basis: 285px;
+    min-width: 285px;
   }
 
-  .features-list {
-    grid-template-columns: 1fr;
+  .hero h1 {
+    font-size: 32px;
   }
 
   .features-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2,minmax(0,1fr));
   }
 }
 
@@ -971,7 +1040,6 @@ footer p {
 
         <div class="app-cover tv-cover">
           <div class="cover-glow"></div>
-
           <div class="cover-label">LIVE TV</div>
 
           <div class="cover-icon">
@@ -1013,8 +1081,6 @@ footer p {
 
           <a
             href="https://www.mediafire.com/file/fqxjur6ca0eiqun/app-debug.apk/file"
-            target="_blank"
-            rel="noopener noreferrer"
             class="download-btn tv"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1034,7 +1100,6 @@ footer p {
 
         <div class="app-cover player-cover">
           <div class="cover-glow"></div>
-
           <div class="cover-label">MEDIA PLAYER</div>
 
           <div class="cover-icon">
@@ -1076,8 +1141,6 @@ footer p {
 
           <a
             href="https://www.mediafire.com/file/38tvthlb0w7oe33/app-release.apk/file"
-            target="_blank"
-            rel="noopener noreferrer"
             class="download-btn player"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1235,15 +1298,11 @@ footer p {
 
     <div class="hero-buttons">
       <a href="https://www.mediafire.com/file/fqxjur6ca0eiqun/app-debug.apk/file"
-         target="_blank"
-         rel="noopener noreferrer"
          class="btn btn-primary">
         تحميل Sabri TV
       </a>
 
       <a href="https://www.mediafire.com/file/38tvthlb0w7oe33/app-release.apk/file"
-         target="_blank"
-         rel="noopener noreferrer"
          class="btn btn-outline">
         تحميل Sabri Player
       </a>
