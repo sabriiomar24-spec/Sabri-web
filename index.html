@@ -81,7 +81,7 @@ body::before {
   opacity: .12;
   background-image:
     linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px, transparent 1px);
   background-size: 45px 45px;
 }
 
@@ -818,8 +818,6 @@ footer p {
     margin-bottom: 25px;
   }
 
-  /* Horizontal app cards */
-
   .apps-grid {
     display: flex;
     overflow-x: auto;
@@ -1082,6 +1080,8 @@ footer p {
           <a
             href="https://www.mediafire.com/file/fqxjur6ca0eiqun/app-debug.apk/file"
             class="download-btn tv"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M12 3v12m-5-5 5 5 5-5"/>
@@ -1142,6 +1142,8 @@ footer p {
           <a
             href="https://appgallery.huawei.com/#/app/C120301611"
             class="download-btn player"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M12 3v12m-5-5 5 5 5-5"/>
@@ -1150,7 +1152,7 @@ footer p {
             تحميل Sabri Player
           </a>
 
-          <p class="download-note">تحميل مجاني عبر MediaFire</p>
+          <p class="download-note">تحميل مجاني عبر Huawei AppGallery</p>
 
         </div>
       </article>
@@ -1222,8 +1224,8 @@ footer p {
       <div class="install-step">
         <div class="step-number">2</div>
         <div>
-          <h3>تحميل ملف APK</h3>
-          <p>ستنتقل إلى MediaFire. اضغط على Download لتحميل الملف.</p>
+          <h3>تحميل التطبيق</h3>
+          <p>لتحميل Sabri TV، انتقل إلى MediaFire واضغط على Download. أما Sabri Player فسيتم فتح صفحته في Huawei AppGallery، ثم اضغط على تثبيت.</p>
         </div>
       </div>
 
@@ -1231,7 +1233,7 @@ footer p {
         <div class="step-number">3</div>
         <div>
           <h3>افتح الملف</h3>
-          <p>بعد اكتمال التحميل، افتح ملف APK من مجلد التنزيلات.</p>
+          <p>إذا حمّلت Sabri TV من MediaFire، افتح ملف APK من مجلد التنزيلات بعد اكتمال التحميل.</p>
         </div>
       </div>
 
@@ -1239,7 +1241,7 @@ footer p {
         <div class="step-number">4</div>
         <div>
           <h3>تثبيت التطبيق</h3>
-          <p>إذا طلب Android السماح بالتثبيت من هذا المصدر، راجع إعدادات الأمان واسمح به إذا كنت تثق بالملف، ثم أكمل التثبيت.</p>
+          <p>إذا طلب Android السماح بالتثبيت من هذا المصدر، راجع إعدادات الأمان واسمح به إذا كنت تثق بالملف، ثم أكمل تثبيت Sabri TV. أما Sabri Player فيُثبّت من AppGallery.</p>
         </div>
       </div>
 
@@ -1261,7 +1263,7 @@ footer p {
 
       <details>
         <summary>هل تطبيقات Sabri مجانية؟</summary>
-        <p>نعم، روابط تحميل التطبيقين متاحة مجاناً عبر MediaFire.</p>
+        <p>نعم، يمكن تحميل Sabri TV مجاناً عبر MediaFire، وتحميل Sabri Player مجاناً عبر Huawei AppGallery.</p>
       </details>
 
       <details>
@@ -1276,12 +1278,12 @@ footer p {
 
       <details>
         <summary>لماذا لا أستطيع تثبيت ملف APK؟</summary>
-        <p>تأكد من اكتمال التحميل، ومن توافق التطبيق مع إصدار Android لديك، ومن السماح بالتثبيت من المصدر الذي حملت منه الملف.</p>
+        <p>إذا كنت تثبت Sabri TV، تأكد من اكتمال التحميل ومن توافق التطبيق مع إصدار Android لديك، ومن السماح بالتثبيت من المصدر الذي حملت منه الملف. أما Sabri Player فيمكن تثبيته من Huawei AppGallery.</p>
       </details>
 
       <details>
         <summary>هل تعمل التطبيقات على iPhone؟</summary>
-        <p>الملفات المتاحة في هذه الصفحة بصيغة APK المخصصة لأجهزة Android.</p>
+        <p>Sabri TV متاح هنا بصيغة APK المخصصة لأجهزة Android، وSabri Player متاح عبر صفحة Huawei AppGallery.</p>
       </details>
 
     </div>
@@ -1297,13 +1299,21 @@ footer p {
     <p>اختر تطبيقك وابدأ تجربتك الآن.</p>
 
     <div class="hero-buttons">
-      <a href="https://www.mediafire.com/file/fqxjur6ca0eiqun/app-debug.apk/file"
-         class="btn btn-primary">
+      <a
+        href="https://www.mediafire.com/file/fqxjur6ca0eiqun/app-debug.apk/file"
+        class="btn btn-primary"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         تحميل Sabri TV
       </a>
 
-      <a href="https://www.mediafire.com/file/38tvthlb0w7oe33/app-release.apk/file"
-         class="btn btn-outline">
+      <a
+        href="https://appgallery.huawei.com/#/app/C120301611"
+        class="btn btn-outline"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         تحميل Sabri Player
       </a>
     </div>
